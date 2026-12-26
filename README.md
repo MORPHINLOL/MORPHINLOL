@@ -36,3 +36,15 @@
   <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
 </p>
 
+
+
+
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=9E1B1B&height=2&section=header" width="100%" alt="divider">
+</p>
+
+
+
+
