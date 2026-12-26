@@ -49,14 +49,25 @@
 
 
 
-<details>
-  <summary><b>♱ notes / FOR ENG & ESP</b></summary>
-  
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="ССЫЛКА_НА_ГИФКУ_ВЕТОК_ИЛИ_ЗВЁЗД_ЛЕВО" width="65" alt="decor left">
+    </td>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" width="140" height="140" alt="cover">
+    </td>
+    <td>
+      <sub><b>NOW PLAYING</b></sub>
 
-  ✦ Translator mode: RU / ENG / ESP
+      <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Зазеркалье — В небе яркая звезда</b></a>
 
-  ✦ Slang & jokes might slip past me, sorry
+      <code>00:46 ━━━━━━●───── 02:20</code>
 
-  ✦ Official AFK boss
-</details>
-
+      <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⇆&nbsp;&nbsp;◁&nbsp;&nbsp;❚❚&nbsp;&nbsp;▷&nbsp;&nbsp;↻</code>
+    </td>
+    <td align="center" valign="middle">
+      <img src="ССЫЛКА_НА_ГИФКУ_ВЕТОК_ИЛИ_ЗВЁЗД_ПРАВО" width="65" alt="decor right">
+    </td>
+  </tr>
+</table>
