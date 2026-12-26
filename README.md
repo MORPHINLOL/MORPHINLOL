@@ -8,7 +8,7 @@
 
 <img width="140" height="140" alt="document_5296667069448759145" src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" />
 
-
+<h3 align="center">𝐅𝐎𝐑 𝐄𝐍𝐆 / 𝐄𝐒𝐏:</h3>
 
 𝐅𝐎𝐑 𝐄𝐍𝐆 / 𝐄𝐒𝐏:
 𝐈 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐚 𝐭𝐫𝐚𝐧𝐬𝐥𝐚𝐭𝐨𝐫. 𝐈 𝐩𝐥𝐚𝐧 𝐭𝐨 𝐢𝐦𝐩𝐫𝐨𝐯𝐞 𝐭𝐡𝐞𝐬𝐞 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞.
