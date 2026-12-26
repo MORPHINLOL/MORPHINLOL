@@ -49,25 +49,3 @@
 
 
 
-<table align="center">
-  <tr>
-    <td align="center" valign="middle">
-      <img src="ССЫЛКА_НА_ГИФКУ_ВЕТОК_ИЛИ_ЗВЁЗД_ЛЕВО" width="65" alt="decor left">
-    </td>
-    <td>
-      <img src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" width="140" height="140" alt="cover">
-    </td>
-    <td>
-      <sub><b>NOW PLAYING</b></sub>
-
-      <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Зазеркалье — В небе яркая звезда</b></a>
-
-      <code>00:46 ━━━━━━●───── 02:20</code>
-
-      <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⇆&nbsp;&nbsp;◁&nbsp;&nbsp;❚❚&nbsp;&nbsp;▷&nbsp;&nbsp;↻</code>
-    </td>
-    <td align="center" valign="middle">
-      <img src="ССЫЛКА_НА_ГИФКУ_ВЕТОК_ИЛИ_ЗВЁЗД_ПРАВО" width="65" alt="decor right">
-    </td>
-  </tr>
-</table>
