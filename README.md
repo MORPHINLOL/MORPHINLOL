@@ -1,6 +1,12 @@
 <img width="452" height="252" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" />
 
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=FF0000&center=true&vCenter=true&width=640&lines=✦+Name:+Komil+%2F+k87Ts+%2F+Morfin+✦;Age:+18+(05.02)" alt="Typing SVG">
+</p>
+
+
+
 ⊹⋆♱  𝐚𝐛𝐨𝐮𝐭 𝐦𝐞  ♱⭒⊹
 
 ˗ˏˋ ★ 𝐍𝐚𝐦𝐞: 𝐊𝐨𝐦𝐢𝐥 / 𝐤𝟖𝟕𝐓𝐬 / 𝐌𝐨𝐫𝐟𝐢𝐧 ★ ˎˊ˗
@@ -20,8 +26,3 @@
 
 <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
 
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=FF0000&center=true&vCenter=true&width=580&lines=Name:+Komil+%2F+k87Ts+%2F+Morfin;Age:+18+(05.02)" alt="Typing SVG">
-</p>
