@@ -18,7 +18,7 @@
 
 𝐈’𝐦 𝐭𝐡𝐞 𝐛𝐨𝐬𝐬 𝐨𝐟 𝐀𝐅𝐊!!!!! 
 
-<img width="852" height="480" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
+<img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
 
 
 
