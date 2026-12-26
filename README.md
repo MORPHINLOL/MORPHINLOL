@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=999999&duration=1&color=E6D5A8&center=true&vCenter=true&width=400&lines=FOR+ENG+%2F+ESP:" alt="FOR ENG / ESP:">
+</p>
+
 <img width="452" height="252" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" />
 
 <h1 align="center">⊹⋆♱  𝐚𝐛𝐨𝐮𝐭 𝐦𝐞  ♱⭒⊹</h1>
