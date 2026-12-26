@@ -2,9 +2,8 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=FF0000&center=true&vCenter=true&width=640&lines=✦+Name:+Komil+%2F+k87Ts+%2F+Morfin+✦;Age:+18+(05.02)" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=FF0000&center=true&vCenter=true&width=680&lines=˗ˏˋ+★+Name:+Komil+%2F+k87Ts+%2F+Morfin+★+ˎˊ˗;Age:+18+(05.02)" alt="Typing SVG">
 </p>
-
 
 
 ⊹⋆♱  𝐚𝐛𝐨𝐮𝐭 𝐦𝐞  ♱⭒⊹
