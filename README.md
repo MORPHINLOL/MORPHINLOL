@@ -11,8 +11,8 @@
 𝐈 𝐦𝐚𝐲 𝐧𝐨𝐭 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐲𝐨𝐮𝐫 𝐬𝐥𝐚𝐧𝐠 𝐨𝐫 𝐣𝐨𝐤𝐞𝐬, 𝐛𝐮𝐭 𝐈’𝐦 𝐭𝐫𝐲𝐢𝐧𝐠. 𝐈’𝐦 𝐧𝐨𝐭 𝐚 𝐟𝐚𝐧 𝐨𝐟 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞 𝐛𝐚𝐫𝐫𝐢𝐞𝐫𝐬.
 
 
+<img width="140" height="140" alt="document_5296667069448759145" src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" />
 
-<img src="850" height="140" alt="document_5296667069448759145" src="https://github.com/user-attachments/assets/b0c223f7-f38c-4c96-8d06-53c8e23e704e" />
 
 
 
