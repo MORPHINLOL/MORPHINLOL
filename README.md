@@ -46,3 +46,17 @@
 <p align="center">
   <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
 </p>
+
+
+
+<details>
+  <summary><b>♱ notes / FOR ENG & ESP</b></summary>
+  
+
+  ✦ Translator mode: RU / ENG / ESP
+
+  ✦ Slang & jokes might slip past me, sorry
+
+  ✦ Official AFK boss
+</details>
+
