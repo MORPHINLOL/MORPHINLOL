@@ -23,8 +23,5 @@
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=9E1B1B&center=true&vCenter=true&width=540&lines=MORPHINLOL;Уездная+больница.;Pony+Town+%7C+RU+%2F+ENG+%2F+ESP" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=FF0000&center=true&vCenter=true&width=580&lines=Name:+Komil+%2F+k87Ts+%2F+Morfin;Age:+18+(05.02)" alt="Typing SVG">
 </p>
-
-
-
