@@ -1,4 +1,4 @@
-<img width="852" height="452" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" />
+<img width="452" height="252" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" />
 
 
 ⊹⋆♱  𝐚𝐛𝐨𝐮𝐭 𝐦𝐞  ♱⭒⊹
