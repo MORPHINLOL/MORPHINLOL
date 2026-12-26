@@ -8,9 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&size=22&pause=1300&color=FF0000&center=true&vCenter=true&width=580&lines=Name:+Komil+%2F+k87Ts+%2F+Morfin;Age:+18+(05.02)" alt="Typing SVG">
 </p>
 
-<img width="140" height="140" alt="document_5296667069448759145" src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" />
-
-
 <table align="center">
   <tr>
     <td>
@@ -18,14 +15,12 @@
     </td>
     <td>
       <sub><b>NOW PLAYING</b></sub><br>
-      <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Исполнитель — Название трека</b></a><br><br>
+      <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Зазеркалье — В небе яркая звезда</b></a><br><br>
       <code>01:14 ━━━━━━●───── 03:45</code><br>
       <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⇆&nbsp;&nbsp;◁&nbsp;&nbsp;❚❚&nbsp;&nbsp;▷&nbsp;&nbsp;↻</code>
     </td>
   </tr>
 </table>
-
-
 
 
 <h3 align="center">𝐅𝐎𝐑 𝐄𝐍𝐆 / 𝐄𝐒𝐏:</h3>
