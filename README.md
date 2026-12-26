@@ -1,4 +1,4 @@
-<img width="852" height="452" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/558af67d-0408-4e02-8f25-060f8beb4984" />
+<img width="850" height="690" alt="document_5296667069448759144" src="https://github.com/user-attachments/assets/cad15f7a-b4ce-4666-9b38-f7aaf76c547b" /><img width="852" height="452" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/558af67d-0408-4e02-8f25-060f8beb4984" />
 
 ⊹⋆♱  𝐚𝐛𝐨𝐮𝐭 𝐦𝐞  ♱⭒⊹
 
@@ -11,5 +11,7 @@
 
 𝐈’𝐦 𝐭𝐡𝐞 𝐛𝐨𝐬𝐬 𝐨𝐟 𝐀𝐅𝐊!!!!! 
 
-<img width="850" height="690" alt="document_5296667069448759145" src="https://github.com/user-attachments/assets/4dbc7a75-7270-47d2-a919-47b873d717db" />
+<img width="852" height="480" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
+
+
 
