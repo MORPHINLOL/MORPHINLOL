@@ -16,7 +16,7 @@
     <td>
       <sub><b>NOW PLAYING</b></sub><br>
       <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Зазеркалье — В небе яркая звезда</b></a><br><br>
-      <code>01:14 ━━━━━━●───── 03:45</code><br>
+      <code>00:46 ━━━━━━●───── 02:20</code><br>
       <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⇆&nbsp;&nbsp;◁&nbsp;&nbsp;❚❚&nbsp;&nbsp;▷&nbsp;&nbsp;↻</code>
     </td>
   </tr>
