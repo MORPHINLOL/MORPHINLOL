@@ -95,12 +95,3 @@
 </p>
 
 
-<table align="center">
-  <tr>
-    <td width="460" align="center">
-      <marquee scrollamount="3" behavior="scroll" direction="left">
-        <b>𝓣𝓱𝓮 𝔀𝓱𝓸𝓵𝓮 𝔀𝓸𝓻𝓵𝓭 𝓲𝓼 𝓰𝓵𝓸𝓸𝓶𝔂 𝔀𝓲𝓽𝓱𝓸𝓾𝓽 𝔂𝓸𝓾, 𝓘 𝓬𝓪𝓷’𝓽 𝓵𝓲𝓿𝓮 𝓪𝓷𝓭 𝓘 𝓱𝓪𝓿𝓮 𝓷𝓮𝓿𝓮𝓻 𝓫𝓮𝓮𝓷 𝓪𝓫𝓵𝓮 𝓽𝓸 𝓵𝓲𝓿𝓮 𝔀𝓲𝓽𝓱𝓸𝓾𝓽 𝔂𝓸𝓾. 𝓦𝓲𝓽𝓱𝓸𝓾𝓽 𝔂𝓸𝓾, 𝓘 𝓪𝓶 𝓵𝓲𝓴𝓮 𝓼𝓶𝓸𝓴𝓮 𝔀𝓲𝓽𝓱𝓸𝓾𝓽 𝓯𝓲𝓻𝓮, 𝓘 𝓬𝓪𝓷’𝓽 𝓫𝓮, 𝓘 𝓭𝓸𝓷’𝓽 𝔀𝓪𝓷𝓽 𝓽𝓸 𝓫𝓮 𝔀𝓲𝓽𝓱𝓸𝓾𝓽 𝔂𝓸𝓾.</b>
-      </marquee>
-    </td>
-  </tr>
-</table>
