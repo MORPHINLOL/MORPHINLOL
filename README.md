@@ -76,6 +76,14 @@
 
 
 
+<img width="473" height="200" alt="загруженное (6)" src="https://github.com/user-attachments/assets/2b6f9391-d7e4-4de1-b5c4-c01736a32dee" />
+
+
+
+
+
+
+
 
 <p align="center">
   <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
