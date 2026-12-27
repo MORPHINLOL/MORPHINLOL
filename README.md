@@ -23,6 +23,15 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=9E1B1B&height=2&section=header" width="100%" alt="divider">
 </p>
 
+
+<p align="center">
+  <marquee scrollamount="4">
+    <b>𝓢𝓵𝓮𝓮𝓹 𝓪𝓷𝓭 𝓭𝓻𝓮𝓪𝓶, 𝓫𝓮𝓬𝓸𝓶𝓮 𝓪𝓷𝓭 𝓯𝓵𝔂, 𝓯𝓵𝓸𝔀 𝓼𝓵𝓸𝔀𝓵𝔂 𝔀𝓲𝓽𝓱 𝓫𝓵𝓸𝓸𝓭, 𝓴𝓷𝓸𝔀 𝓪𝓷𝓭 𝓷𝓸𝓽 𝓴𝓷𝓸𝔀, 𝓬𝓻𝔂 𝓸𝓾𝓽 𝓲𝓷 𝓼𝓲𝓵𝓮𝓷𝓬𝓮, 𝓺𝓾𝓲𝓮𝓽𝓵𝔂 𝓼𝓪𝔂: 𝓘 𝓴𝓷𝓸𝔀 — 𝔀𝓲𝓽𝓱 𝔂𝓸𝓾, 𝔀𝓲𝓽𝓱 𝔂𝓸𝓾 𝓪𝓽 𝓽𝓱𝓮 𝓮𝓭𝓰𝓮, 𝓘 𝓽𝓪𝓴𝓮 𝓽𝓱𝓮 𝓻𝓲𝓼𝓴</b>
+  </marquee>
+</p>
+
+
+
 <table align="center">
   <tr>
     <td>
