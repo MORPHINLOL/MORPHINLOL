@@ -32,6 +32,8 @@
 
 
 
+
+
 <table align="center">
   <tr>
     <td>
@@ -103,4 +105,24 @@
   <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
 </p>
 
+
+
+
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" width="140" height="140" alt="cover">
+    </td>
+    <td>
+      <sub><b>NOW PLAYING</b></sub><br>
+      <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Зазеркалье — В небе яркая звезда</b></a><br><br>
+      <code>00:46 ━━━━━━●───── 02:20</code><br>
+      <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⇆&nbsp;&nbsp;◁&nbsp;&nbsp;❚❚&nbsp;&nbsp;▷&nbsp;&nbsp;↻</code>
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/9ad64a20-355c-4ea0-9f57-7ce6ad0d05b6" width="105" alt="загруженное (1)">
+    </td>
+  </tr>
+</table>
 
