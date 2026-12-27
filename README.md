@@ -74,7 +74,19 @@
 </table>
 
 
-
+<table align="center">
+  <tr>
+    <td valign="middle" width="55%">
+      ✧˖° 𝐈 𝐜𝐨𝐦𝐦𝐮𝐧𝐢𝐜𝐚𝐭𝐞 𝐭𝐡𝐫𝐨𝐮𝐠𝐡 𝐚 𝐭𝐫𝐚𝐧𝐬𝐥𝐚𝐭𝐨𝐫. 𝐈 𝐩𝐥𝐚𝐧 𝐭𝐨 𝐢𝐦𝐩𝐫𝐨𝐯𝐞 𝐭𝐡𝐞𝐬𝐞 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞𝐬 𝐢𝐧 𝐭𝐡𝐞 𝐟𝐮𝐭𝐮𝐫𝐞.<br><br>
+      ✧˖° 𝐈 𝐦𝐚𝐲 𝐧𝐨𝐭 𝐮𝐧𝐝𝐞𝐫𝐬𝐭𝐚𝐧𝐝 𝐲𝐨𝐮𝐫 𝐬𝐥𝐚𝐧𝐠 𝐨𝐫 𝐣𝐨𝐤𝐞𝐬 𝐛𝐮𝐭 𝐈’𝐦 𝐭𝐫𝐲𝐢𝐧𝐠.<br><br>
+      ✧˖° 𝐈’𝐦 𝐧𝐨𝐭 𝐚 𝐟𝐚𝐧 𝐨𝐟 𝐥𝐚𝐧𝐠𝐮𝐚𝐠𝐞 𝐛𝐚𝐫𝐫𝐢𝐞𝐫𝐬.<br><br>
+      ✧˖° 𝐈’𝐦 𝐭𝐡𝐞 𝐛𝐨𝐬𝐬 𝐨𝐟 𝐀𝐅𝐊!!!!
+    </td>
+    <td valign="middle" align="center" width="45%">
+      <img src="https://github.com/user-attachments/assets/155fb164-fb9e-400c-9d3a-5d804c846096" width="100%" alt="5ef7dba3-f753-4d3d-8fee-88a757c1edbf (1)">
+    </td>
+  </tr>
+</table>
 
 
 
@@ -109,6 +121,8 @@
 
 
 
+
+<img width="400" height="402" alt="5ef7dba3-f753-4d3d-8fee-88a757c1edbf (1)" src="https://github.com/user-attachments/assets/155fb164-fb9e-400c-9d3a-5d804c846096" />
 
 
 
