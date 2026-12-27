@@ -104,7 +104,10 @@
 
 
 
-<img width="452" height="250" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e0cf4b12-5978-45da-92b7-e7c4d7b58092" />
-
-
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/dfb65261-5dbd-4393-9429-b86e9152473d" width="130" height="130" alt="left gif">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/e0cf4b12-5978-45da-92b7-e7c4d7b58092" width="452" height="250" alt="center gif">
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/dfb65261-5dbd-4393-9429-b86e9152473d" width="130" height="130" alt="right gif">
+</p>
