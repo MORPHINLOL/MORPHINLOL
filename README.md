@@ -132,3 +132,12 @@
     </td>
   </tr>
 </table>
+
+
+
+
+
+
+
+<img width="480" height="360" alt="загруженное (7)" src="https://github.com/user-attachments/assets/9c5a7f95-5ae3-4486-94e6-9b57e19c378d" />
+
