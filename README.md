@@ -49,4 +49,4 @@
 
 
 
-<img width="400" height="285" alt="a0d71e5c-244b-4e37-9363-ca465aff5f70цветы" src="https://github.com/user-attachments/assets/701d2b2f-16a1-4a44-b15c-6be12222633e" />
+
