@@ -109,11 +109,9 @@
 
 
 
+
 <table align="center">
   <tr>
-    <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/c5fa11ee-b776-425a-ab8e-b1183db3874e" width="180" alt="decor left">
-    </td>
     <td>
       <img src="https://github.com/user-attachments/assets/f1497700-6801-4d09-a2d9-a157d9e7fb98" width="140" height="140" alt="cover">
     </td>
