@@ -52,13 +52,13 @@
 <table align="center">
   <tr>
     <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="120" alt="decor left">
+      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="175" alt="decor left">
     </td>
     <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" width="452" height="252" alt="document_5296667069448759076">
+      <img src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" width="320" alt="document_5296667069448759076">
     </td>
     <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="120" alt="decor right">
+      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="175" alt="decor right">
     </td>
   </tr>
 </table>
