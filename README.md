@@ -49,4 +49,5 @@
 
 
 
+<img width="400" height="320" alt="загруженное (5)" src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" />
 
