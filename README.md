@@ -49,3 +49,4 @@
 
 
 
+<img width="400" height="250" alt="7f2903b0-b3a8-469c-9a81-da35757e9cceбабочка" src="https://github.com/user-attachments/assets/0733fa8d-850c-4ba0-87d4-5691b2ea74b9" />
