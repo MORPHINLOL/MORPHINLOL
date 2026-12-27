@@ -139,5 +139,27 @@
 
 
 
-<img width="480" height="360" alt="загруженное (7)" src="https://github.com/user-attachments/assets/9c5a7f95-5ae3-4486-94e6-9b57e19c378d" />
+<table align="center">
+  <tr>
+    <td valign="middle">
+      <table>
+        <tr>
+          <td valign="middle">
+            <img src="https://github.com/user-attachments/assets/01b58dfc-9184-4d08-877c-8b7085e0906c" width="140" height="140" alt="cover">
+          </td>
+          <td valign="middle">
+            <sub><b>NOW PLAYING</b></sub><br>
+            <a href="https://open.spotify.com/track/132g429mKwqu48kYEu0JyM"><b>Зазеркалье — В небе яркая звезда</b></a><br><br>
+            <code>00:46 ━━━━━━●───── 02:20</code><br>
+            <code>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⇆&nbsp;&nbsp;◁&nbsp;&nbsp;❚❚&nbsp;&nbsp;▷&nbsp;&nbsp;↻</code>
+          </td>
+        </tr>
+      </table>
+    </td>
+    <td valign="middle" align="center">
+      <img src="https://github.com/user-attachments/assets/9ad64a20-355c-4ea0-9f57-7ce6ad0d05b6" width="105" alt="загруженное (1)">
+    </td>
+  </tr>
+</table>
+
 
