@@ -107,8 +107,3 @@
 
 
 
-<img width="400" height="402" alt="5ef7dba3-f753-4d3d-8fee-88a757c1edbf (1)" src="https://github.com/user-attachments/assets/155fb164-fb9e-400c-9d3a-5d804c846096" />
-
-
-
-
