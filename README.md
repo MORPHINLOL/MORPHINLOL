@@ -1,8 +1,18 @@
 𝐌𝐲 𝐨𝐥𝐝 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 ➤➤➤ 
 
-<p align="center">
-  <img width="452" height="252" alt="document_5296667069448759076" src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="120" alt="decor left">
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" width="452" height="252" alt="document_5296667069448759076">
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="120" alt="decor right">
+    </td>
+  </tr>
+</table>
 
 <h1 align="center">⊹⋆♱  𝐚𝐛𝐨𝐮𝐭 𝐦𝐞  ♱⭒⊹</h1>
 
@@ -49,16 +59,3 @@
 
 
 
-<table align="center">
-  <tr>
-    <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="95" alt="decor left">
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/2cad37b3-e596-423d-b182-658698281e95" width="430" alt="document_5296667069448759076">
-    </td>
-    <td align="center" valign="middle">
-      <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="95" alt="decor right">
-    </td>
-  </tr>
-</table>
