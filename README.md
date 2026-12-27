@@ -48,12 +48,6 @@
 
 ✧˖° 𝐈’𝐦 𝐭𝐡𝐞 𝐛𝐨𝐬𝐬 𝐨𝐟 𝐀𝐅𝐊!!!!!
 
-<p align="center">
-  <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
-</p>
-
-
-
 <table align="center">
   <tr>
     <th align="left">✧˖° 𝐂𝐚𝐭𝐞𝐠𝐨𝐫𝐲</th>
@@ -79,4 +73,14 @@
     <td colspan="2" align="center">✧˖° <b>𝐃𝐌 𝐦𝐞!</b> 𝐈 𝐝𝐨𝐧’𝐭 𝐦𝐢𝐧𝐝 𝐜𝐡𝐚𝐭𝐭𝐢𝐧𝐠, 𝐟𝐞𝐞𝐥 𝐟𝐫𝐞𝐞 𝐭𝐨 𝐭𝐞𝐱𝐭 𝐦𝐞.</td>
   </tr>
 </table>
+
+
+
+
+<p align="center">
+  <img width="452" height="280" alt="document_5296667069448759140" src="https://github.com/user-attachments/assets/e77a2090-b179-4e43-8342-b3c78dd9062c" />
+</p>
+
+
+
 
