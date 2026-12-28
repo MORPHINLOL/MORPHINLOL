@@ -1,6 +1,6 @@
 сук мне лень доделывать, короч норм
 
-𝐌𝐲 𝐨𝐥𝐝 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 ➤➤➤ 
+𝐌𝐲 𝐨𝐥𝐝 𝐫𝐞𝐩𝐨𝐬𝐢𝐭𝐨𝐫𝐲 ➤➤➤ https://github.com/KOMMERCHESKYY
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/09fd8515-a890-40b9-90c5-5e2dae504935" width="100" alt="decor left">
